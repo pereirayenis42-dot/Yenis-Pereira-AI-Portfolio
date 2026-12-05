@@ -76,4 +76,4 @@ Coursework was completed as part of ITAI 1378 at Houston Community College. Indi
 
 - GitHub: [pereirayenis42-dot](https://github.com/pereirayenis42-dot)
 - Professional email: yenis_pereira@yahoo.com
-- LinkedIn: linkedin.com/in/yenis-pereira-403ab2ba
+- LinkedIn: www.linkedin.com/in/yenis-pereira-403ab2ba
