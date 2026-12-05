@@ -1,0 +1,5 @@
+task,correct_or_rejected,total,percentage
+Chart interpretation,3,4,75
+Misleading prompt rejection,3,4,75
+Parking occupancy,3,9,33.3333
+Receipt reading,2,2,100
